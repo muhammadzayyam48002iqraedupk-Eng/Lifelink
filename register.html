@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register - LifeLink Blood Donation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a href="index.html"><img src="images/logo.svg" alt="LifeLink logo" width="210" height="50"></a>
+<nav><a href="index.html">Home</a> | <a href="eligibility.html">Who can donate</a> | <a href="blood-groups.html">Blood groups</a> | <a href="register.html" aria-current=page>Register</a> | <a href="contact.html">Contact</a></nav>
+</header>
+<main>
+<h1>Register as a donor</h1>
+<p>This is a demonstration form. Do not enter real personal details: nothing is saved.</p>
+<form action="thank-you.html" method="get">
+<label for="name">Full name</label><input id="name" type="text" required>
+<label for="age">Age</label><input id="age" type="number" min="18" max="60" required>
+<label for="weight">Weight (kg)</label><input id="weight" type="number" min="50" required>
+<label for="group">Blood group</label><select id="group" required><option value="">Choose</option><option>O-</option><option>O+</option><option>A-</option><option>A+</option><option>B-</option><option>B+</option><option>AB-</option><option>AB+</option></select>
+<label for="phone">Phone (11 digits)</label><input id="phone" type="tel" pattern="[0-9]{11}" required>
+<label for="city">City</label><input id="city" type="text" required>
+<fieldset><legend>Have you donated before?</legend>
+<label><input type="radio" name="before" required> Yes</label><label><input type="radio" name="before"> No</label></fieldset>
+<label><input type="checkbox" required> I understand this is a demo</label>
+<button type="submit">Register</button>
+</form>
+</main>
+<footer><p>LifeLink is a student project for information only. It is not a real blood bank. In an emergency, contact your nearest hospital.</p></footer>
+</body>
+</html>
