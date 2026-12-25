@@ -14,23 +14,24 @@
 <nav><a href="index.html">Home</a><a href="eligibility.html">Who can donate</a><a href="blood-groups.html">Blood groups</a><a href="register.html" aria-current=page>Register</a><a href="tools.html">Tools</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a class="cta" href="register.html">Donate now</a></nav>
 </header>
 <main>
-<h1>Register as a donor</h1>
-<p>This is a demonstration form. Do not enter real personal details: nothing is saved.</p>
-<form action="thank-you.html" method="get">
-<label for="name">Full name</label><input id="name" type="text" required>
-<label for="age">Age</label><input id="age" type="number" min="18" max="60" required>
-<label for="weight">Weight (kg)</label><input id="weight" type="number" min="50" required>
-<label for="group">Blood group</label><select id="group" required><option value="">Choose</option><option>O-</option><option>O+</option><option>A-</option><option>A+</option><option>B-</option><option>B+</option><option>AB-</option><option>AB+</option></select>
-<label for="phone">Phone (11 digits)</label><input id="phone" type="tel" pattern="[0-9]{11}" required>
-<label for="city">City</label><input id="city" type="text" required>
+<h1>Register as a donor</h1><div class="split"><aside class="card"><h2>Before you register</h2><ul><li>Age 18 to 60</li><li>Weight at least 50 kg</li><li>Feeling healthy</li></ul><p><a href="eligibility.html">Full guidelines</a></p></aside><div class="card">
+<p>This is a student project, so please use test details only. What you submit is sent through Formspree to the project owner.</p>
+<form id="reg" action="https://formspree.io/f/xoewyjkb" method="post"><input type="hidden" name="_subject" value="New LifeLink donor registration">
+<label for="name">Full name</label><input id="name" name="name" type="text" required>
+<label for="age">Age</label><input id="age" name="age" type="number" min="18" max="60" required>
+<label for="weight">Weight (kg)</label><input id="weight" name="weight" type="number" min="50" required>
+<label for="group">Blood group</label><select id="group" name="bloodgroup" required><option value="">Choose</option><option>O-</option><option>O+</option><option>A-</option><option>A+</option><option>B-</option><option>B+</option><option>AB-</option><option>AB+</option></select>
+<label for="phone">Phone (11 digits)</label><input id="phone" name="phone" type="tel" pattern="[0-9]{11}" required>
+<label for="city">City</label><input id="city" name="city" type="text" required>
 <fieldset><legend>Have you donated before?</legend>
-<label><input type="radio" name="before" required> Yes</label><label><input type="radio" name="before"> No</label></fieldset>
-<label><input type="checkbox" required> I understand this is a demo</label>
-<button type="submit">Register</button>
-</form>
+<label><input type="radio" name="donated_before" value="Yes" required> Yes</label><label><input type="radio" name="donated_before" value="No"> No</label></fieldset>
+<label><input type="checkbox" name="consent" value="Yes" required> I agree to these details being sent and saved</label>
+<button type="submit">Register</button><p id="status" role="status"></p>
+</form></div></div>
 </main>
 <footer><div><h3>LifeLink</h3><p>A student project for information only, not a real blood bank.</p></div><div><h3>Explore</h3><p><a href="tools.html">Donor tools</a><br><a href="faq.html">FAQ and quiz</a><br><a href="register.html">Register</a></p></div><div><h3>Emergency</h3><p>Contact your nearest hospital.</p></div></footer>
 <button id="theme" aria-label="Switch dark mode">🌓</button>
+<script src="register.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
