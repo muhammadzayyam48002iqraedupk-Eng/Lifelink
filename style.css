@@ -21,3 +21,23 @@ nav a{text-decoration:none;border-radius:20px;padding:4px 10px}nav a[aria-curren
 .card{border:1px solid #ecd3d7;border-radius:14px;padding:14px 18px;margin:12px 0;box-shadow:0 3px 10px #a3112a14}.card b{font-size:1.6em;color:#a3112a}
 [hidden]{display:none!important}button{border-radius:24px;cursor:pointer}#groups button{margin:4px;min-width:64px}#groups button[aria-pressed=true]{background:#231a1c}summary{cursor:pointer;font-weight:bold}
 @media(max-width:600px){.menu{display:block}nav{display:none;width:100%}nav.open{display:grid}.hero{flex-direction:column;text-align:center}}
+.hero{background:linear-gradient(120deg,#4a0512,#a3112a 60%,#e0435c);color:#fff;padding:56px 32px;box-shadow:0 14px 34px #a3112a55}
+.hero h1{color:#fff;font-size:2.6em;line-height:1.15;margin-top:0}
+.hero .btn{background:#fff;color:#a3112a;border-color:#fff;font-weight:bold}.hero .btn.alt{background:transparent;color:#fff}
+.hero img{background:#fff;border-radius:50%;padding:22px;animation:beat 1.8s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.07)}30%{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.hero img{animation:none}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center;margin:20px 0}
+.stats strong{display:block;font-size:2.4em;color:#a3112a}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tiles a{border:2px solid #a3112a;border-radius:14px;padding:14px;text-align:center;font-weight:bold;font-size:1.3em;text-decoration:none}
+.tiles a:hover,.tiles a:focus{background:#a3112a;color:#fff}
+.card{transition:transform .2s}.card:hover{transform:translateY(-4px)}canvas{max-width:100%;border-radius:14px;margin-top:12px}
+#theme{position:fixed;right:14px;bottom:14px;margin:0;padding:10px 14px}
+.dark body,.dark header{background:#171013;color:#f3e9eb}
+.dark h1,.dark h2,.dark a,.dark .card b,.dark .stats strong{color:#ff8fa0}
+.dark th,.dark nav a[aria-current]{background:#3a1b22}.dark .hero h1{color:#fff}
+.dark .hero .btn{color:#a3112a}.dark .hero .btn.alt,.dark .btn,.dark .tiles a:hover{color:#fff}.dark .btn.alt{background:transparent}
+.dark header img{background:#fff;border-radius:10px;padding:0 6px}
+.dark input,.dark select,.dark textarea{background:#241a1d;color:#fff}
+@media(max-width:600px){.hero h1{font-size:2em}.tiles{gap:6px}}
