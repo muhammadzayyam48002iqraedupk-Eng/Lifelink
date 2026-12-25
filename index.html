@@ -7,29 +7,15 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<p class="alert">Emergency? Contact your nearest hospital immediately.</p>
 <header>
 <a href="index.html"><img src="images/logo.svg" alt="LifeLink logo" width="210" height="50"></a>
-<nav><a href="index.html" aria-current=page>Home</a> | <a href="eligibility.html">Who can donate</a> | <a href="blood-groups.html">Blood groups</a> | <a href="register.html">Register</a> | <a href="contact.html">Contact</a></nav>
+<button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰ Menu</button>
+<nav><a href="index.html" aria-current=page>Home</a><a href="eligibility.html">Who can donate</a><a href="blood-groups.html">Blood groups</a><a href="register.html">Register</a><a href="tools.html">Tools</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
 </header>
 <main>
-<h1>Give blood, help save a life</h1>
-<p>Families often <strong>search for blood donors at the last moment</strong>. LifeLink puts donation facts and donor registration in one place.</p>
-<img src="images/donate.svg" alt="A red drop of blood with a white heart" width="220" height="260">
-<h2>Why donate?</h2>
-<ul>
-<li>Accident and surgery patients may need blood urgently.</li>
-<li>Thalassaemia patients may need regular transfusions.</li>
-<li>Mothers can lose a lot of blood during childbirth.</li>
-</ul>
-<h2>How donation works</h2>
-<ol>
-<li>Register your details.</li>
-<li>Get a health check at a blood bank.</li>
-<li>Donate, which usually takes about 10 minutes.</li>
-<li>Rest, drink fluids and have a snack.</li>
-</ol>
-<p><a href="register.html">Register as a donor</a></p>
-<p>Learn more from the <a href="https://www.who.int/health-topics/blood-transfusion-safety" target="_blank" rel="noopener">World Health Organization</a>.</p>
+<button class="btn alt" onclick="for(const x of document.querySelectorAll('.lang'))x.hidden=!x.hidden">English / اردو</button>
+<div class="lang"><section class="hero"><div><h1>Give blood, help save a life</h1><p>Donation facts, compatibility tools and donor registration in one place.</p><a class="btn" href="register.html">Become a donor</a> <a class="btn alt" href="tools.html">Check compatibility</a></div><img src="images/donate.svg" alt="Blood drop with a heart" width="170" height="200"></section><h2>Why donate?</h2><div class="cards"><div class="card"><b>🚑</b><h3>Accidents</h3><p>Injured patients may need blood urgently.</p></div><div class="card"><b>🩸</b><h3>Thalassaemia</h3><p>Patients may need regular transfusions.</p></div><div class="card"><b>🤱</b><h3>Childbirth</h3><p>Mothers can lose a lot of blood.</p></div></div><h2>How it works</h2><div class="cards"><div class="card"><b>1</b><h3>Register</h3><p>Share your details.</p></div><div class="card"><b>2</b><h3>Health check</h3><p>Staff confirm you can donate.</p></div><div class="card"><b>3</b><h3>Donate and rest</h3><p>Then drink fluids and have a snack.</p></div></div></div><div class="lang" lang="ur" dir="rtl" hidden><section class="hero"><div><h1>خون دیں، زندگی بچانے میں مدد کریں</h1><p>خون کے عطیے کی معلومات، بلڈ گروپ ٹولز اور ڈونر رجسٹریشن ایک جگہ۔</p><a class="btn" href="register.html">ڈونر بنیں</a> <a class="btn alt" href="tools.html">بلڈ گروپ دیکھیں</a></div><img src="images/donate.svg" alt="Blood drop with a heart" width="170" height="200"></section><h2>خون کیوں دیں؟</h2><div class="cards"><div class="card"><b>🚑</b><h3>حادثات</h3><p>زخمی مریضوں کو فوری خون درکار ہو سکتا ہے۔</p></div><div class="card"><b>🩸</b><h3>تھیلیسیمیا</h3><p>مریضوں کو باقاعدگی سے خون لگ سکتا ہے۔</p></div><div class="card"><b>🤱</b><h3>زچگی</h3><p>ماؤں کا کافی خون ضائع ہو سکتا ہے۔</p></div></div><h2>طریقہ کار</h2><div class="cards"><div class="card"><b>1</b><h3>رجسٹریشن</h3><p>اپنی تفصیل دیں۔</p></div><div class="card"><b>2</b><h3>طبی معائنہ</h3><p>عملہ اہلیت کی تصدیق کرتا ہے۔</p></div><div class="card"><b>3</b><h3>عطیہ اور آرام</h3><p>پھر مشروب اور ہلکا ناشتہ لیں۔</p></div></div></div>
 </main>
 <footer><p>LifeLink is a student project for information only. It is not a real blood bank. In an emergency, contact your nearest hospital.</p></footer>
 </body>

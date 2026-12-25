@@ -7,9 +7,11 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<p class="alert">Emergency? Contact your nearest hospital immediately.</p>
 <header>
 <a href="index.html"><img src="images/logo.svg" alt="LifeLink logo" width="210" height="50"></a>
-<nav><a href="index.html">Home</a> | <a href="eligibility.html" aria-current=page>Who can donate</a> | <a href="blood-groups.html">Blood groups</a> | <a href="register.html">Register</a> | <a href="contact.html">Contact</a></nav>
+<button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰ Menu</button>
+<nav><a href="index.html">Home</a><a href="eligibility.html" aria-current=page>Who can donate</a><a href="blood-groups.html">Blood groups</a><a href="register.html">Register</a><a href="tools.html">Tools</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
 </header>
 <main>
 <h1>Who can donate</h1>
@@ -22,6 +24,7 @@
 <tr><td>Haemoglobin</td><td>At least 12.5 g/dL</td></tr>
 <tr><td>Gap between whole blood donations</td><td>At least 3 months (often 4 for women)</td></tr>
 </table>
+<p><small>Sources: <a href="https://www.who.int/campaigns/world-blood-donor-day/who-can-give-blood">WHO</a> (age, weight; some countries stop at 60) and <a href="https://www.blood.co.uk/who-can-give-blood/">NHS Blood and Transplant</a> (12 weeks men, 16 weeks women). Local rules may differ.</small></p>
 <h2>Wait or ask a doctor first if you</h2>
 <ul>
 <li>have a fever or infection</li>
