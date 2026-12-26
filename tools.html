@@ -11,7 +11,7 @@
 <header>
 <a href="index.html"><img src="images/logo.svg" alt="LifeLink logo" width="210" height="50"></a>
 <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰ Menu</button>
-<nav><a href="index.html">Home</a><a href="eligibility.html">Who can donate</a><a href="blood-groups.html">Blood groups</a><a href="register.html">Register</a><a href="tools.html" aria-current=page>Tools</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a class="cta" href="register.html">Donate now</a></nav>
+<nav><a href="index.html">Home</a><a href="eligibility.html">Who can donate</a><a href="blood-groups.html">Blood groups</a><a href="register.html">Register</a><a href="tools.html" aria-current=page>Tools</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="donate.html">Where to donate</a><a href="about.html">About</a><a class="cta" href="register.html">Donate now</a></nav>
 </header>
 <main>
 <h1>Donor tools</h1>
@@ -23,7 +23,7 @@
 <section class="card" id="request"><h2>Urgent blood request</h2><p>Creates a message for you to share.</p><label for="rg">Blood group needed</label><select id="rg"><option>O-</option><option>O+</option><option>A-</option><option>A+</option><option>B-</option><option>B+</option><option>AB-</option><option>AB+</option></select><label for="rh">Hospital and city</label><input id="rh"><label for="rp">Contact number</label><input id="rp" type="tel"><button onclick="request()">Create message</button><p id="reqOut" aria-live="polite"></p><a id="wa" class="btn" target="_blank" rel="noopener" hidden>Share on WhatsApp</a></section>
 <section class="card"><h2>My donor card</h2><p>Made on your device.</p><label for="cn">Name</label><input id="cn" maxlength="24"><label for="cg">Blood group</label><select id="cg"><option>O-</option><option>O+</option><option>A-</option><option>A+</option><option>B-</option><option>B+</option><option>AB-</option><option>AB+</option></select><button onclick="card()">Create card</button><canvas id="cv" width="600" height="320" hidden></canvas><p><a id="dl" class="btn" download="donor-card.png" hidden>Download card</a></p></section><p><small>Sources: <a href="https://www.who.int/campaigns/world-blood-donor-day/who-can-give-blood">WHO</a> (age, weight; some countries stop at 60) and <a href="https://www.blood.co.uk/who-can-give-blood/">NHS Blood and Transplant</a> (12 weeks men, 16 weeks women). Local rules may differ.</small></p><script src="tools.js"></script>
 </main>
-<footer><div><h3>LifeLink</h3><p>Blood donation information and tools. LifeLink is not a hospital or blood bank.</p></div><div><h3>Explore</h3><p><a href="tools.html">Donor tools</a><br><a href="faq.html">FAQ and quiz</a><br><a href="register.html">Register</a></p></div><div><h3>Emergency</h3><p>Contact your nearest hospital.</p></div></footer>
+<footer><div><h3>LifeLink</h3><p>Blood donation information and tools. LifeLink is not a hospital or blood bank.</p></div><div><h3>Explore</h3><p><a href="tools.html">Donor tools</a><br><a href="faq.html">FAQ and quiz</a><br><a href="register.html">Register</a><br><a href="privacy.html">Privacy</a></p></div><div><h3>Emergency</h3><p>Contact your nearest hospital.</p></div></footer>
 <button id="theme" aria-label="Switch dark mode">🌓</button>
 <script src="app.js"></script>
 </body>

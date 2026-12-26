@@ -11,13 +11,13 @@
 <header>
 <a href="index.html"><img src="images/logo.svg" alt="LifeLink logo" width="210" height="50"></a>
 <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰ Menu</button>
-<nav><a href="index.html">Home</a><a href="eligibility.html">Who can donate</a><a href="blood-groups.html">Blood groups</a><a href="register.html">Register</a><a href="tools.html">Tools</a><a href="faq.html">FAQ</a><a href="contact.html" aria-current=page>Contact</a><a class="cta" href="register.html">Donate now</a></nav>
+<nav><a href="index.html">Home</a><a href="eligibility.html">Who can donate</a><a href="blood-groups.html">Blood groups</a><a href="register.html">Register</a><a href="tools.html">Tools</a><a href="faq.html">FAQ</a><a href="contact.html" aria-current=page>Contact</a><a href="donate.html">Where to donate</a><a href="about.html">About</a><a class="cta" href="register.html">Donate now</a></nav>
 </header>
 <main>
 <h1>Contact us</h1>
 <p>Have a question? Send us a message.</p>
 
-<form id="reg" action="https://formspree.io/f/xoewyjkb" method="post"><input type="hidden" name="_subject" value="LifeLink contact message">
+<p><strong>Email:</strong> blooddonation@example.com (example address)<br>To reach us, please use the form below.</p><form id="reg" action="https://formspree.io/f/xoewyjkb" method="post"><input type="hidden" name="_subject" value="LifeLink contact message">
 <label for="n">Your name</label><input id="n" name="name" type="text" required>
 <label for="e">Your email</label><input id="e" name="email" type="email" required>
 <label for="m">Message</label><textarea id="m" name="message" rows="5" required></textarea>
@@ -25,7 +25,7 @@
 </form>
 <section class="card center"><h2>Open on your phone</h2><img src="qr.png" alt="QR code for the LifeLink website" width="180" height="180"></section>
 </main>
-<footer><div><h3>LifeLink</h3><p>Blood donation information and tools. LifeLink is not a hospital or blood bank.</p></div><div><h3>Explore</h3><p><a href="tools.html">Donor tools</a><br><a href="faq.html">FAQ and quiz</a><br><a href="register.html">Register</a></p></div><div><h3>Emergency</h3><p>Contact your nearest hospital.</p></div></footer>
+<footer><div><h3>LifeLink</h3><p>Blood donation information and tools. LifeLink is not a hospital or blood bank.</p></div><div><h3>Explore</h3><p><a href="tools.html">Donor tools</a><br><a href="faq.html">FAQ and quiz</a><br><a href="register.html">Register</a><br><a href="privacy.html">Privacy</a></p></div><div><h3>Emergency</h3><p>Contact your nearest hospital.</p></div></footer>
 <button id="theme" aria-label="Switch dark mode">🌓</button>
 <script src="register.js"></script>
 <script src="app.js"></script>
